@@ -14,10 +14,9 @@ read -r q; [ "$q" = "who let the dogs out?" ] && echo "????"
 ##### `downstream_scripts` - YB
 ###### • `hpt_assign.sh` <br>• `hpt_tie_check.py` <br>• `primer_mismatch_scan.py` <br>• `check_haplotype.py` <br>• `dropout_by_haplotype.py`.
 
-<img width="350" alt="hund_mtDNA" src="https://github.com/user-attachments/assets/2e06e55c-41d4-44d4-8dba-d71b4794ebff" />
-
 ##### `databases`
 ###### • `HPT_database` <br>• `barcodes` <br>• `samples_NB` <br>
 
 ##### `consensus assemblies` 
 ##### `mtDNA control regions`
+
